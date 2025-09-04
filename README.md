@@ -2,12 +2,8 @@
 
 I'm a backend-leaning developer from Sweden with a Bachelor's degree in Software Engineering. I'm passionate about writing clean, efficient code and building systems that are reliable and easy to maintain.
 
-While I'm still early in my career, I’ve spent a lot of time learning by doing—building projects, exploring different parts of the stack, and focusing especially on how things work behind the scenes. I enjoy working with APIs, databases, and backend logic, and I’m always looking to improve and pick up new tools.
-
 Lately, I've been expanding my knowledge in cloud computing, particularly with **AWS**, as I'm very interested in infrastructure, deployment, and building scalable backend systems in the cloud.
 
-I am currently open to new job opportunities and collaborations in software development.  
-📫 **Contact:** elvishasanajcollaboration@gmail.com
 
 ---
 
