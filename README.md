@@ -5,7 +5,6 @@ I'm a backend-leaning developer from Sweden with a Bachelor's degree in Software
 Lately, I've been expanding my knowledge in cloud computing, particularly with **AWS**, as I'm very interested in infrastructure, deployment, and building scalable backend systems in the cloud.
 
 
----
 
 ## Tech Stack
 <p>
@@ -24,10 +23,3 @@ Lately, I've been expanding my knowledge in cloud computing, particularly with *
 </p>
 
 ---
-
-## About Me
-
--  Based in Sweden  
--  Bachelor's in Software Engineering  
--  Especially interested in backend development, cloud infrastructure (**AWS**), and system architecture  
--  Always learning, building, and improving  
