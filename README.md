@@ -1,4 +1,4 @@
-<h1 align="center">hi, i'm elvis</h1>
+<h1 align="center">hi!</h1>
 
 <p align="center">
   Backend Engineer · AI Systems · Cloud
